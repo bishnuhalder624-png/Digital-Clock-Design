@@ -115,7 +115,7 @@ Some features I would love to add in future updates:
 
 Passionate about Web Development and continuously learning new technologies.
 
-- GitHub: [Your GitHub Profile]((https://www.linkedin.com/in/bishnu-halder-b08448427))
+- GitHub: [Your GitHub Profile](https://www.linkedin.com/in/bishnu-halder-b08448427)
 - LinkedIn: [Your LinkedIn Profile](https://github.com/bishnuhalder624-png)
 
 ## ⭐ Support
